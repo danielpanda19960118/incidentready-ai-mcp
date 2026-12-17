@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Agent IR readiness: score, tabletop scenarios, runbooks, kill-switch checklist, evidence log.",
+  "name": "io.github.danielpanda19960118/incidentready-ai-mcp",
+  "packages": [
+    {
+      "identifier": "incidentready-ai-mcp-server",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "registryType": "npm",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "1.0.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/danielpanda19960118/incidentready-ai-mcp"
+  },
+  "title": "IncidentReady AI Agent IR Readiness",
+  "version": "1.0.0",
+  "websiteUrl": "https://incidentready-ai-demo.pages.dev/"
+}

@@ -1,0 +1,40 @@
+{
+  "author": "DanielVerse",
+  "bin": {
+    "incidentready-ai-mcp-server": "index.js"
+  },
+  "description": "Free MCP server for agent incident-response readiness: 24-question assessment, seeded tabletop scenarios, runbooks, kill-switch checklist and evidence log templates. Preparedness aid, not an IR service.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.js",
+    "lib/core.js",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "homepage": "https://incidentready-ai-demo.pages.dev/",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "incident-response",
+    "ai-agents",
+    "tabletop",
+    "runbook",
+    "readiness"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "mcpName": "io.github.danielpanda19960118/incidentready-ai-mcp",
+  "name": "incidentready-ai-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielpanda19960118/incidentready-ai-mcp.git"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/server.test.js"
+  },
+  "version": "1.0.0"
+}
